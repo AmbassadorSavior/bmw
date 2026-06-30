@@ -1,0 +1,488 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,Helvetica,sans-serif;
+}
+/* 
+body{
+background:#000;
+} */
+
+/* Navbar */
+
+.navbar{
+background:transparent !important;
+position:absolute;
+width:100%;
+z-index:999;
+}
+
+.navbar-brand img{
+width:55px;
+}
+
+/* .nav-link{
+color:#fff!important;
+margin:0 10px;
+font-size:15px;
+}
+
+.right-icons i{
+color:#fff;
+font-size:20px;
+margin-left:20px;
+cursor:pointer;
+} */
+
+/* Hero */
+
+.hero{
+
+height:100vh;
+
+background:url("images/mig.webp") center center/cover no-repeat;
+
+position:relative;
+
+display:flex;
+
+align-items:center;
+
+}
+
+.hero::before{
+
+content:"";
+
+position:absolute;
+
+width:100%;
+
+height:100%;
+
+background:rgba(0,0,0,.45);
+
+}
+
+.hero-content{
+
+position:relative;
+
+z-index:2;
+
+color:#fff;
+
+}
+
+.hero h1{
+
+font-size:60px;
+
+font-weight:bold;
+
+}
+
+.hero p{
+
+font-size:20px;
+
+margin-top:20px;
+
+margin-bottom:35px;
+
+max-width:600px;
+
+}
+
+.btn-blue{
+
+background:#0084ff;
+
+color:#fff;
+
+padding:14px 40px;
+
+border-radius:0;
+
+}
+
+.btn-outline-light{
+
+padding:14px 40px;
+
+border-radius:0;
+
+}
+
+.top-text{
+
+position:absolute;
+
+top:150px;
+
+right:100px;
+
+color:#fff;
+
+text-align:right;
+
+z-index:2;
+
+}
+
+.top-text h2{
+
+font-size:50px;
+
+font-weight:bold;
+
+line-height:1.1;
+
+}
+.man{
+    width: 189px;
+    height: 50px;
+    align-content: center;
+}
+
+
+  body {
+    background-color: #f2efe9;
+  }
+
+  .discover-section {
+    padding: 50px 40px;
+  }
+
+  .discover-title {
+    font-size: 1.9rem;
+    font-weight: 400;
+    color: #1a1a1a;
+    margin: 0;
+  }
+
+  .see-offers-btn {
+    background-color: #1c69d4;
+    color: #fff;
+    border: none;
+    padding: 16px 0;
+    width: 220px;
+    font-weight: 600;
+    font-size: 0.95rem;
+    letter-spacing: 0.3px;
+    border-radius: 2px;
+    transition: background-color 0.2s ease;
+  }
+
+  .see-offers-btn:hover {
+    background-color: #14509c;
+    color: #fff;
+  }
+
+  @media (max-width: 767px) {
+    .discover-section .row {
+      text-align: center;
+    }
+    .see-offers-btn {
+      margin-top: 20px;
+      width: 100%;
+    }
+  }
+
+  .lease-card {
+    position: relative;
+    border-radius: 6px;
+    overflow: hidden;
+    height: 600px;
+    color: #fff;
+    background-size: cover;
+    background-position: center;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  }
+
+  /* Replace these with your own car photos */
+  .car1 { background-image: linear-gradient(rgba(20,20,25,0.05), rgba(15,15,20,0.85)), url('images/card2.webp'); }
+  .car2 { background-image: linear-gradient(rgba(20,20,25,0.05), rgba(15,15,20,0.85)), url('images/card3.webp'); }
+  .car3 { background-image: linear-gradient(rgba(20,20,25,0.05), rgba(15,15,20,0.85)), url('images/card4.webp'); }
+
+  .year-badge {
+    position: absolute;
+    top: 24px;
+    left: 24px;
+    background: rgba(255,255,255,0.85);
+    color: #1a1a1a;
+    font-size: 0.85rem;
+    font-weight: 600;
+    padding: 4px 10px;
+    border-radius: 2px;
+  }
+
+  .card-content {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    padding: 28px;
+  }
+
+  .model-name {
+    font-size: 1.5rem;
+    font-weight: 400;
+    margin-bottom: 10px;
+  }
+
+  .lease-price {
+    font-size: 1.15rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .terms-text {
+    font-size: 0.88rem;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    color: #e7e7e7;
+  }
+
+.ma{
+    height: 50px;
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+}
+
+@media(max-width:768px){
+
+.hero h1{
+
+font-size:42px;
+
+}
+
+.top-text{
+
+display:none;
+
+}
+
+}
+ body {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    height: 100%;
+  }
+
+  .mk{
+    position: absolute;
+    top: 50%;
+    left: 19%;
+    transform: translate(-50%, -50%);
+  }
+  .hero-section {
+    position: relative;
+    width: 100vw;
+    max-width: 100%;
+    min-height: 80vh;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to right, rgba(10,10,15,0.85) 0%, rgba(10,10,15,0.35) 45%, rgba(10,10,15,0.05) 65%),
+                       url('images/sectio2.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+  }
+
+  .hero-content {
+    color: #fff;
+    padding: 60px;
+    max-width: 480px;
+  }
+
+  .hero-title {
+    font-size: 2.1rem;
+    font-weight: 400;
+    letter-spacing: 1px;
+    line-height: 1.3;
+    margin-bottom: 18px;
+    text-transform: uppercase;
+  }
+
+  .hero-subtitle {
+    font-size: 0.85rem;
+    letter-spacing: 1.5px;
+    color: #d8d8d8;
+    margin-bottom: 28px;
+  }
+
+  .learn-more-btn {
+    background-color: #1c69d4;
+    color: #fff;
+    border: none;
+    padding: 12px 30px;
+    font-weight: 600;
+    font-size: 0.9rem;
+    border-radius: 2px;
+    transition: background-color 0.2s ease;
+  }
+
+  .learn-more-btn:hover {
+    background-color: #14509c;
+    color: #fff;
+  }
+
+  @media (max-width: 767px) {
+    .hero-section {
+      height: 100vh;
+    }
+    .hero-content {
+      padding-left: 30px;
+      max-width: 90%;
+    }
+    .hero-title {
+      font-size: 1.5rem;
+    }
+  }
+
+  .nap{
+    
+    position: relative;
+    width: 100vw;
+    max-width: 100%;
+    min-height: 80vh;
+    margin: 0;
+    padding: 0;
+    background-image: linear-gradient(to right, rgba(10,10,15,0.85) 0%, rgba(10,10,15,0.35) 45%, rgba(10,10,15,0.05) 65%),
+                       url('images/section3.webp');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    
+  }
+
+    .bmw-services{
+        padding:90px 0;
+        background:#fff;
+    }
+
+    .section-title{
+        font-size:1rem;
+        font-weight:200;
+        color:#222;
+    }
+
+    .section-subtitle{
+        font-size:1.2rem;
+        color:#666;
+        margin-bottom:70px;
+    }
+
+    .service-card{
+        text-align:center;
+        transition:.3s;
+        padding:20px;
+    }
+
+    .service-card:hover{
+        transform:translateY(-8px);
+    }
+
+    .service-card i{
+        font-size:60px;
+        color:#555;
+        margin-bottom:25px;
+    }
+
+    .service-card h4{
+        font-size:1.25rem;
+        font-weight:100;
+        color:#333;
+        margin-bottom:25px;
+    }
+
+    .service-card a{
+        color:#222;
+        text-decoration:none;
+        font-weight:500;
+        font-size:1rem;
+    }
+
+    .service-card a:hover{
+        color:#0d6efd;
+    }
+
+    @media(max-width:768px){
+
+        .section-title{
+            font-size:2.2rem;
+        }
+
+        .section-subtitle{
+            font-size:1rem;
+            margin-bottom:50px;
+        }
+
+        .service-card{
+            margin-bottom:50px;
+        }
+    }
+
+    
+        .financial-section{
+            padding:100px 0;
+            background:#fff;
+        }
+
+        .financial-section img{
+            width:100%;
+            height:450px;
+            object-fit:cover;
+        }
+
+        .financial-content{
+            padding-left:60px;
+        }
+
+        .financial-content h2{
+            font-size:2.5rem;
+            font-weight:300;
+            color:#444;
+            line-height:1.3;
+            margin-bottom:30px;
+        }
+
+        .financial-content p{
+            font-size:18px;
+            color:#666;
+            line-height:1.8;
+            margin-bottom:40px;
+        }
+
+        .financial-content a{
+            text-decoration:none;
+            color:#111;
+            font-weight:500;
+            font-size:17px;
+        }
+
+        .financial-content a:hover{
+            color:#0066b1;
+        }
+
+        @media(max-width:992px){
+
+            .financial-content{
+                padding-left:0;
+                margin-top:40px;
+                text-align:center;
+            }
+
+            .financial-section img{
+                height:auto;
+            }
+
+            .financial-content h2{
+                font-size:2rem;
+            }
+        }
